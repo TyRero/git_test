@@ -1,0 +1,5 @@
+Hi!
+So if you are unsure what the name and full extension is for a file, use:
+ls -F
+This command will display the full names and extensions of the files to appropriately delete them with rmdir OR rm
+:)
